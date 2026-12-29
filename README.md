@@ -3,8 +3,8 @@
 Zappy is an Android app that uses your phone for you when you say its name and a command.
 
 <p align="center">
-  <a href="../../raw/main/Zappy-v2.0.apk"><img src="images/download.png" width="360" alt="Download Zappy"></a><br>
-  <a href="../../raw/main/Zappy-v2.0.apk"><b>Zappy-v2.0.apk</b></a> · about 50 MB · <a href="#install">How to install it</a>
+  <a href="https://github.com/Feldotpng/Zappy-Phone-Screen-Control/raw/main/Zappy-v2.0.apk"><img src="images/download.png" width="360" alt="Download Zappy"></a><br>
+  <a href="https://github.com/Feldotpng/Zappy-Phone-Screen-Control/raw/main/Zappy-v2.0.apk"><b>Zappy-v2.0.apk</b></a> · about 50 MB · <a href="#install">How to install it</a>
 </p>
 
 ## Main uses
